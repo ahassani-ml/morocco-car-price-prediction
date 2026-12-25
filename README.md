@@ -28,7 +28,7 @@ On average the estimate is about 13,600 MAD away from the advertised price. Thes
 ## Run the web app
 
 ```bash
-git clone https://github.com/DOWNLOAD-it/morocco-car-price-prediction.git
+git clone https://github.com/ahassani-ml/morocco-car-price-prediction.git
 cd morocco-car-price-prediction
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
